@@ -12,8 +12,8 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <ваш-url-репозитория>
-cd <название-папки>
+git clone https://github.com/artem93plf/ToDo-REST-API-Golang-
+cd ToDo-REST-API-Golang-
 ```
 
 2. Загрузите зависимости:
